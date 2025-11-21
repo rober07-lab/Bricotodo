@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="css/estilos2.css">
+</head>
+<body>
+    <h1>Formulario de Información</h1>
+    <form action="procesa.php"></form>
+    <fieldset>
+        <legend>Sus Datos</legend>
+        <form action="">
+            <p>
+                <label for="nom y ape">Nombre y apellidos:</label>
+                <input type="text" name="Nombre y apellidos" id="nom y ape" required maxlength="50">
+            </p>
+            <p>
+                <label for="contr">Contraseña:</label>
+                <input type="password" name="Contraseña" id="contr" 
+                maxlength="8">
+            </p>
+            <p>
+                <label for="usu">Usuario:</label>
+                <input type="text" name="Usuario" id="usu" disabled placeholder="Anónimo">
+            </p>
+            <p>
+            Nivel:
+            </p>
+            <p>
+                <input type="radio" name="nivel" id="profesional">
+                <label for="profesional">Profesional</label>
+                
+            </p>
+             <p>
+                <input type="radio" name="nivel" id="avanzado">
+                <label for="avanzado">Avanzado</label>
+            </p>
+             <p>
+                <input type="radio" name="nivel" id="principiante">
+                <label for="principiante">Principiante</label>
+            </p>
+    </fieldset>
+    <p>
+        <label for="nacionalidad">Nacionalidad:</label>
+        <select name="nacionalidad" id="nac">
+            <option value="esp">España</option>
+            <option value="port">Portugal</option>
+            <option value="fra">Francia</option>
+            <option value="al">Alemán</option>
+        </select>
+    </p>
+    <p>
+        <p>
+            <label for="desc">Descripción:</label>
+            <textarea name="Descripción" id="desc" cols="30" rows="4"></textarea>
+        </p>
+    </p>
+    <p>
+        <input type="radio" name="Deseo" id="des">
+        <label for="des">Deseo recibir información sobre novedades y ofertas.</label>
+    </p>
+    <p>
+        <input type="radio" name="Declaro" id="decl">
+        <label for="decl">Declaro haber leído y aceptar las condiciones generales del programa y la normativa sobre protección de datos.</label>
+    </p>
+    <p>
+        Adjuntar foto <input type="file" name="foto" id="foto">
+    </p>
+    <p>
+        <input type="submit" name="Enviar" id="env">
+        <input type="reset" name="borrar" id="bor" value="Borrar datos">
+    </p>
+        </form>
+</body>
+</html>
